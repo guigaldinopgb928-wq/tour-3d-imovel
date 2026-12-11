@@ -4,6 +4,8 @@ Um tour em 3D em que a pessoa anda pela casa como num jogo, pelo navegador do co
 
 **[Abrir o tour](https://guigaldinopgb928-wq.github.io/tour-3d-imovel/)**
 
+![Fachada da casa no tour 3D](docs/screenshot.jpg)
+
 ## O problema
 
 Fotos de anúncio não dão noção de como os ambientes se ligam, e uma visita presencial custa tempo para o corretor e para o cliente. Tours 3D prontos dependem de câmeras e serviços pagos.
